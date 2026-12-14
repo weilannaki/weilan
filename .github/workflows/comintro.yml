@@ -1,0 +1,200 @@
+# COM INTRO デプロイ workflow(npx comintro init が生成。手で編集しても構いません)
+# COM INTRO 部署 workflow(由 npx comintro init 生成,也可以手动编辑)
+# ビルド成果物のフォルダを変えたい場合は、下の COMINTRO_DIR のコメントを外して指定します。
+# 如需更改构建产物所在的文件夹,请取消下面 COMINTRO_DIR 的注释并指定。
+name: comintro
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: comintro
+  cancel-in-progress: true
+env:
+  COMINTRO_SITE: weilan
+  COMINTRO_PORTAL: https://portal.com-intro.com
+  # COMINTRO_DIR: dist
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        if: ${{ hashFiles('package.json') != '' }}
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: ビルド / 构建
+        if: ${{ hashFiles('package.json') != '' }}
+        run: npm ci && npm run build
+
+      - name: 成果物を確認 / 检查构建产物
+        run: |
+          set -eu
+          if [ -f package.json ]; then DIR="${COMINTRO_DIR:-dist}"; else DIR="${COMINTRO_DIR:-site}"; fi
+          case "$DIR" in
+            .|./|/*|*..*)
+              echo "COMINTRO_DIR に ${DIR} は指定できません。ビルド成果物用のサブフォルダを指定してください。"
+              echo "COMINTRO_DIR 不能指定为 ${DIR}。请指定一个存放构建产物的子文件夹。"
+              exit 1
+              ;;
+          esac
+          if [ ! -d "$DIR" ]; then
+            echo "成果物フォルダ ${DIR} が見つかりません。ビルド出力先を確認するか、COMINTRO_DIR を指定してください。"
+            echo "找不到产物文件夹 ${DIR}。请确认构建输出目录,或指定 COMINTRO_DIR。"
+            exit 1
+          fi
+          if [ ! -f "$DIR/index.html" ]; then
+            echo "${DIR}/index.html がありません。"
+            echo "缺少 ${DIR}/index.html。"
+            exit 1
+          fi
+          rm -rf "$RUNNER_TEMP/comintro-artifact"
+          mkdir -p "$RUNNER_TEMP/comintro-artifact"
+          cp -R "$DIR"/. "$RUNNER_TEMP/comintro-artifact"/
+          rm -rf "$RUNNER_TEMP/comintro-artifact/.git" "$RUNNER_TEMP/comintro-artifact/.github"
+
+      - name: deploy ブランチへ push / 推送到 deploy 分支
+        id: push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/comintro-artifact"
+          git init -q -b deploy
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -f
+          git commit -q -m "deploy ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: デプロイを依頼して結果を待つ / 请求部署并等待结果
+        env:
+          COMINTRO_DEPLOY_TOKEN: ${{ secrets.COMINTRO_DEPLOY_TOKEN }}
+          DEPLOY_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          set -eu
+          TIMEOUT_MSG="portal の応答がタイムアウトしました。デプロイは続行している可能性があります。portal のデプロイ記録を確認してください。
+          portal 响应超时。部署可能仍在继续。请在 portal 中查看部署记录。"
+          errcode() {
+            node -e 'try{const j=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(String(j.error||""))}catch(e){console.log("")}' < "$1"
+          }
+          hint() {
+            case "$1" in
+              invalid_token) echo "デプロイトークンが正しくありません。portal で「トークン再発行」をして、npx comintro init をやり直してください。"; echo "部署令牌不正确。请在 portal 中点击「重新生成令牌」,然后重新执行 npx comintro init。" ;;
+              suspended) echo "このサイトは停止中です。管理者に連絡してください。"; echo "该站点已被停用。请联系管理员。" ;;
+              invalid_sha) echo "コミット ID が不正です。もう一度 push してください。"; echo "提交 ID 不合法。请重新 push。" ;;
+              dockerfile_modified) echo "Dockerfile が書き換えられています。workflow が書き出すものから変更しないでください。"; echo "Dockerfile 被改动过。请不要修改 workflow 自动生成的内容。" ;;
+              deploy_key_not_added) echo "リポジトリの Settings > Deploy keys にデプロイキー(公開鍵)が追加されていません。npx comintro init を実行するか、portal の手動セットアップ ① を行ってください。"; echo "仓库的 Settings > Deploy keys 中尚未添加部署密钥(公钥)。请执行 npx comintro init,或按 portal 的手动设置步骤 ① 操作。" ;;
+              repo_fetch_failed) echo "deploy ブランチを取得できませんでした。少し待ってからもう一度 push してください。"; echo "无法获取 deploy 分支。请稍等片刻后重新 push。" ;;
+              coolify_error) echo "デプロイ基盤でエラーが発生しました。少し待ってからもう一度 push してください。"; echo "部署平台发生错误。请稍等片刻后重新 push。" ;;
+              "not found") echo "サイトまたはデプロイが見つかりません。portal のデプロイ記録を確認してください。"; echo "找不到站点或部署记录。请在 portal 中查看部署记录。" ;;
+            esac
+          }
+          # portal は Dockerfile の照合などを済ませてから応答するため、開始リクエストは長めに待つ
+          # portal 会先完成 Dockerfile 的核对等处理再响应,因此启动请求要等待较长时间
+          RC=0
+          HTTP=$(curl -sS --max-time 120 -o "$RUNNER_TEMP/comintro-resp.json" -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer ${COMINTRO_DEPLOY_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d "{\"sha\":\"${DEPLOY_SHA}\"}" \
+            "${COMINTRO_PORTAL}/api/deploy/${COMINTRO_SITE}") || RC=$?
+          if [ "$RC" -eq 28 ]; then
+            echo "$TIMEOUT_MSG"
+            exit 1
+          fi
+          if [ "$RC" -ne 0 ]; then
+            echo "デプロイ API に接続できませんでした。時間をおいてもう一度 push してください。"
+            echo "无法连接部署 API。请稍后重新 push。"
+            exit 1
+          fi
+          case "$HTTP" in
+            2??) ;;
+            *)
+              CODE=$(errcode "$RUNNER_TEMP/comintro-resp.json")
+              # JSON でない 524/522/502 は Cloudflare の応答(portal 側の処理は続いている可能性がある)
+              case "$HTTP" in
+                524|522|502)
+                  if [ -z "$CODE" ]; then
+                    echo "$TIMEOUT_MSG"
+                    exit 1
+                  fi
+                  ;;
+              esac
+              echo "HTTP ${HTTP}: ${CODE}"
+              hint "$CODE"
+              exit 1
+              ;;
+          esac
+          RESP=$(cat "$RUNNER_TEMP/comintro-resp.json")
+          PARSED=$(printf '%s' "$RESP" | node -e 'const j=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log((j.inFlight?"1":"0")+" "+(j.deployment||""))')
+          INFLIGHT=${PARSED%% *}
+          DEPLOYMENT=${PARSED#* }
+          if [ "$INFLIGHT" = "1" ]; then
+            echo "別のデプロイが進行中のため、この push はデプロイされていません。完了後にもう一度 push してください。"
+            echo "另一个部署正在进行,本次 push 未被部署。请在其完成后重新 push。"
+            exit 1
+          fi
+          if [ -z "$DEPLOYMENT" ]; then
+            echo "デプロイ API の応答が不正です。"
+            echo "部署 API 的响应不合法。"
+            exit 1
+          fi
+          echo "デプロイを開始しました: ${DEPLOYMENT}"
+          echo "已开始部署: ${DEPLOYMENT}"
+          END=$(( $(date +%s) + 600 ))
+          i=0
+          while [ "$i" -lt 120 ] && [ "$(date +%s)" -lt "$END" ]; do
+            sleep 5
+            i=$((i + 1))
+            RC=0
+            HTTP=$(curl -sS --max-time 30 -o "$RUNNER_TEMP/comintro-status.json" -w '%{http_code}' -H "Authorization: Bearer ${COMINTRO_DEPLOY_TOKEN}" \
+              "${COMINTRO_PORTAL}/api/deploy/${COMINTRO_SITE}/${DEPLOYMENT}") || RC=$?
+            if [ "$RC" -ne 0 ]; then
+              echo "状態の取得に失敗しました。再試行します。"
+              echo "获取状态失败,正在重试。"
+              continue
+            fi
+            case "$HTTP" in
+              2??) ;;
+              401|403|404)
+                CODE=$(errcode "$RUNNER_TEMP/comintro-status.json")
+                echo "HTTP ${HTTP}: ${CODE}"
+                hint "$CODE"
+                exit 1
+                ;;
+              *)
+                echo "状態の取得に失敗しました(HTTP ${HTTP})。再試行します。"
+                echo "获取状态失败(HTTP ${HTTP}),正在重试。"
+                continue
+                ;;
+            esac
+            S=$(node -e 'try{const j=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log((j.status||"")+" "+(j.error||""))}catch(e){console.log(" ")}' < "$RUNNER_TEMP/comintro-status.json")
+            STATUS=${S%% *}
+            ERR=${S#* }
+            echo "状態: ${STATUS}"
+            echo "状态: ${STATUS}"
+            if [ "$STATUS" = "finished" ]; then
+              echo "デプロイが完了しました。"
+              echo "部署已完成。"
+              exit 0
+            fi
+            if [ "$STATUS" = "failed" ]; then
+              echo "デプロイに失敗しました。"
+              echo "部署失败。"
+              if [ -n "$ERR" ]; then echo "エラー: ${ERR}"; echo "错误: ${ERR}"; fi
+              if [ "$ERR" = "deploy_key_not_added" ]; then
+                echo "リポジトリの Settings > Deploy keys にデプロイキー(公開鍵)が追加されていません。npx comintro init を実行するか、portal のサイト詳細の手動セットアップ ① を行ってください。"
+                echo "仓库的 Settings > Deploy keys 中尚未添加部署密钥(公钥)。请执行 npx comintro init,或按 portal 站点详情中的手动设置步骤 ① 操作。"
+              fi
+              exit 1
+            fi
+          done
+          echo "10 分以内にデプロイが完了しませんでした。portal のデプロイ記録を確認してください。"
+          echo "10 分钟内部署未完成。请在 portal 中查看部署记录。"
+          exit 1
