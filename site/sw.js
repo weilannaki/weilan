@@ -1,16 +1,8 @@
 'use strict';
-// 只为同源工作台程序提供断网回退。不拦截外部企业查询、项目正文或下载。
-const prefix='baifang-static-';
-const version=prefix+'daily-modules-1';
-const files=['./','index.html'];
-const allowed=new Set(files.map(path=>new URL(path,self.registration.scope).href));
-self.addEventListener('install',event=>{
-  event.waitUntil((async()=>{
-    const cache=await caches.open(version);
-    await cache.addAll([...allowed].map(url=>new Request(url,{cache:'reload'})));
-    await self.skipWaiting();
-  })());
-});
+// Only cache an invitation screen. Never fall back to a pre-authorization build.
+const prefix='baifang-static-',version=prefix+'entry-1';
+const allowed=new Set(['./','index.html'].map(path=>new URL(path,self.registration.scope).href));
+self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>{
   event.waitUntil((async()=>{
     for(const id of await caches.keys())if(id.startsWith(prefix)&&id!==version)await caches.delete(id);
@@ -21,16 +13,14 @@ self.addEventListener('fetch',event=>{
   const req=event.request;
   if(req.method!=='GET'||!allowed.has(req.url))return;
   event.respondWith((async()=>{
-    const cache=await caches.open(version);
+    const cache=await caches.open(version).catch(()=>null);
     try{
-      const response=await fetch(req,{cache:'no-cache'});
-      if(response.ok&&!response.redirected){
-        try{await cache.put(req,response.clone());}catch{}
-        return response;
+      const res=await fetch(req,{cache:'no-store'});
+      if(res.ok&&!res.redirected&&(await res.clone().text()).includes('<meta name="baifang-entry" content="1">')){
+        try{await cache?.put(req,res.clone());}catch{}
+        return res;
       }
-      return await cache.match(req)||response;
-    }catch{
-      return await cache.match(req)||Response.error();
-    }
+    }catch{}
+    return (await cache?.match(req))||new Response('请联网后重新打开工作台。',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}});
   })());
 });
