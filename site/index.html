@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101113">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-YgkzkTYumA2A5vUgGS+t1E75df+hQlGnMeVVT98CFW4='; manifest-src data:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; connect-src 'self' https://api.rss2json.com https://api.gleif.org https://zh.wikipedia.org https://en.wikipedia.org https://ja.wikipedia.org https://www.wikidata.org https://api.ror.org https://datacenter-web.eastmoney.com https://np-anotice-stock.eastmoney.com https://np-cnotice-stock.eastmoney.com; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5wK+7gR0L3Qv+MuXKTJX9gdDj4Nm2+kWERSVUQU28PY='; manifest-src data:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; connect-src 'self' https://api.rss2json.com https://api.gleif.org https://zh.wikipedia.org https://en.wikipedia.org https://ja.wikipedia.org https://www.wikidata.org https://api.ror.org https://datacenter-web.eastmoney.com https://np-anotice-stock.eastmoney.com https://np-cnotice-stock.eastmoney.com; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="核对企业公开信息和对接人，分析需求与切入点，分别制作出差计划、逐日日报和总结报告。">
   <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoi5ouc6K6/5pyJ5pa5IMK3IOWVhuWKoeW3peS9nOWPsCIsInNob3J0X25hbWUiOiLmi5zorr/mnInmlrkiLCJkZXNjcmlwdGlvbiI6IuS8geS4muiDjOiwg+OAgemcgOaxgueglOWIpOOAgeWHuuW3ruiuoeWIkuOAgeaXpeaKpeS4juaAu+e7kyIsImxhbmciOiJ6aC1DTiIsInN0YXJ0X3VybCI6Imh0dHBzOi8vd2VpbGFuLmNvbS1pbnRyby5jb20vIiwic2NvcGUiOiJodHRwczovL3dlaWxhbi5jb20taW50cm8uY29tLyIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwiYmFja2dyb3VuZF9jb2xvciI6IiMwZDBlMTAiLCJ0aGVtZV9jb2xvciI6IiMxMDExMTMiLCJpY29ucyI6W3sic3JjIjoiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCNGJXeHVjejBpYUhSMGNEb3ZMM2QzZHk1M015NXZjbWN2TWpBd01DOXpkbWNpSUhkcFpIUm9QU0l5TlRZaUlHaGxhV2RvZEQwaU1qVTJJaUIyYVdWM1FtOTRQU0l3SURBZ01UQXdJREV3TUNJK0NpQThaR1ZtY3o0S0lDQWdQR3hwYm1WaGNrZHlZV1JwWlc1MElHbGtQU0p6YkdGaUlpQjRNajBpTUM0MklpQjVNajBpTVNJK0NpQWdJQ0FnUEhOMGIzQWdjM1J2Y0MxamIyeHZjajBpSXpKa01tUXpNQ0l2UGp4emRHOXdJRzltWm5ObGREMGlNU0lnYzNSdmNDMWpiMnh2Y2owaUl6QmpNR1F4TUNJdlBnb2dJQ0E4TDJ4cGJtVmhja2R5WVdScFpXNTBQZ29nSUNBOGJHbHVaV0Z5UjNKaFpHbGxiblFnYVdROUltZHZiR1FpSUhneFBTSXdJaUI1TVQwaU1DSWdlREk5SWk0NUlpQjVNajBpTVNJK0NpQWdJQ0FnUEhOMGIzQWdjM1J2Y0MxamIyeHZjajBpSTJabVpqQmpOQ0l2UGp4emRHOXdJRzltWm5ObGREMGlMalExSWlCemRHOXdMV052Ykc5eVBTSWpaVGhpWmpjNUlpOCtQSE4wYjNBZ2IyWm1jMlYwUFNJdU56SWlJSE4wYjNBdFkyOXNiM0k5SWlObVkyVXhZVE1pTHo0OGMzUnZjQ0J2Wm1aelpYUTlJakVpSUhOMGIzQXRZMjlzYjNJOUlpTmlaVGczTkRBaUx6NEtJQ0FnUEM5c2FXNWxZWEpIY21Ga2FXVnVkRDRLSUNBZ1BHeHBibVZoY2tkeVlXUnBaVzUwSUdsa1BTSmljbTl1ZW1VaUlIZ3lQU0l1TmlJZ2VUSTlJakVpUGdvZ0lDQWdJRHh6ZEc5d0lITjBiM0F0WTI5c2IzSTlJaU5qWm1FeU5XRWlMejQ4YzNSdmNDQnZabVp6WlhROUlqRWlJSE4wYjNBdFkyOXNiM0k5SWlNM05qVXhNbVVpTHo0S0lDQWdQQzlzYVc1bFlYSkhjbUZrYVdWdWRENEtJRHd2WkdWbWN6NEtJRHh5WldOMElIZzlJaklpSUhrOUlqSWlJSGRwWkhSb1BTSTVOaUlnYUdWcFoyaDBQU0k1TmlJZ2NuZzlJakl5SWlCbWFXeHNQU0oxY213b0kzTnNZV0lwSWlCemRISnZhMlU5SWlOaE9UZzBORGtpSUhOMGNtOXJaUzEzYVdSMGFEMGlNaUl2UGdvZ1BIQmhkR2dnWm1sc2JEMGlkWEpzS0NObmIyeGtLU0lnWkQwaVRURTJJRFF5SURNeUlETTBWamMyVERFMklEWTRXazB6TnlBeU5pQTFOQ0F4TjFZNE5rd3pOeUEzT0ZwTk5Ua2dORGtnTnpRZ05ERldOelZNTlRrZ09ETmFJaTgrQ2lBOGNHRjBhQ0JtYVd4c1BTSjFjbXdvSTJKeWIyNTZaU2tpSUdROUlrMDFOQ0F4TnlBMk5TQXlNMVkwTUV3MU9TQTBNMVk0TTB3MU5DQTRObHBOTnpRZ05ERWdPRFFnTkRaV05qbE1OelFnTnpWYUlpOCtDaUE4Y0dGMGFDQmtQU0pOTXpjZ01qWWdOVFFnTVRjZ05qVWdNak5OTVRZZ05ESWdNeklnTXpSTk5Ua2dORGtnTnpRZ05ERWdPRFFnTkRZaUlHWnBiR3c5SW01dmJtVWlJSE4wY205clpUMGlJMlptWmpGaVpDSWdjM1J5YjJ0bExYZHBaSFJvUFNJeExqUWlMejRLUEM5emRtYytDZz09Iiwic2l6ZXMiOiJhbnkiLCJ0eXBlIjoiaW1hZ2Uvc3ZnK3htbCJ9XX0=">
   <title>拜访有方 · 商务工作台</title>
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+CiA8ZGVmcz4KICAgPGxpbmVhckdyYWRpZW50IGlkPSJzbGFiIiB4Mj0iMC42IiB5Mj0iMSI+CiAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzJkMmQzMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBjMGQxMCIvPgogICA8L2xpbmVhckdyYWRpZW50PgogICA8bGluZWFyR3JhZGllbnQgaWQ9ImdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9Ii45IiB5Mj0iMSI+CiAgICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjBjNCIvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjZThiZjc5Ii8+PHN0b3Agb2Zmc2V0PSIuNzIiIHN0b3AtY29sb3I9IiNmY2UxYTMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiZTg3NDAiLz4KICAgPC9saW5lYXJHcmFkaWVudD4KICAgPGxpbmVhckdyYWRpZW50IGlkPSJicm9uemUiIHgyPSIuNiIgeTI9IjEiPgogICAgIDxzdG9wIHN0b3AtY29sb3I9IiNjZmEyNWEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3NjUxMmUiLz4KICAgPC9saW5lYXJHcmFkaWVudD4KIDwvZGVmcz4KIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgcng9IjIyIiBmaWxsPSJ1cmwoI3NsYWIpIiBzdHJva2U9IiNhOTg0NDkiIHN0cm9rZS13aWR0aD0iMiIvPgogPHBhdGggZmlsbD0idXJsKCNnb2xkKSIgZD0iTTE2IDQyIDMyIDM0Vjc2TDE2IDY4Wk0zNyAyNiA1NCAxN1Y4NkwzNyA3OFpNNTkgNDkgNzQgNDFWNzVMNTkgODNaIi8+CiA8cGF0aCBmaWxsPSJ1cmwoI2Jyb256ZSkiIGQ9Ik01NCAxNyA2NSAyM1Y0MEw1OSA0M1Y4M0w1NCA4NlpNNzQgNDEgODQgNDZWNjlMNzQgNzVaIi8+CiA8cGF0aCBkPSJNMzcgMjYgNTQgMTcgNjUgMjNNMTYgNDIgMzIgMzRNNTkgNDkgNzQgNDEgODQgNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZjFiZCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KPC9zdmc+Cg==">
+
 
 
 
@@ -535,6 +536,23 @@ details[open]>summary {margin-bottom:8px}
 .builtin-label:is([data-state=login],[data-state=offline],[data-state=idle]) .glyph{display:none}
 #lookup-hint .link{font-size:inherit;line-height:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:380px){#agent-research .glyph{display:none}.auto-actions.with-agent{column-gap:6px}}
+
+/* Review the four items above the full, independent original report. */
+#stage0:is(.switching,.agent-switch)>.research-supplement { display:none; }
+#stage0>.research-supplement { align-self:start; }
+#stage0 #company-profile { align-self:start; }
+#stage0 #profile-text { height:clamp(132px,18vh,226px); }
+@media (max-width:780px) { #stage0>.research-supplement { order:1; } }
+#company-profile { scroll-margin-top:80px; }
+#profile-preview { width:min(920px,94vw); }
+#profile-preview-company { color:var(--gold); margin-top:6px; }
+.profile-compare { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-bottom:14px; }
+.profile-compare section { min-width:0; background:#151517; border:1px solid var(--border); border-radius:12px; padding:16px; }
+.profile-compare section:last-child { border-color:var(--gold-edge); }
+.profile-compare h3 { margin:0 0 10px; color:var(--gold-light); }
+.profile-compare p { max-height:35vh; overflow:auto; white-space:pre-wrap; }
+.profile-compare .refs { max-height:14vh; overflow:auto; }
+@media(max-width:700px){.profile-compare { grid-template-columns:minmax(0,1fr); }}
 /* web-chat.css */
 #web-chat {width:min(760px,95vw);max-height:92vh;max-height:92dvh;overscroll-behavior:contain}
 #web-chat .card-heading{margin-bottom:4px}
@@ -579,6 +597,121 @@ details[open]>summary {margin-bottom:8px}
   #web-lookup .row{gap:7px}
   #wl-preview{font-size:16px}
 }
+/* profile.css */
+/* Keep the review panel responsive to either the split view or a full row. */
+#company-profile {
+  container: profile / inline-size;
+  display: flex;
+  flex-direction: column;
+}
+#profile-progress {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+  color: var(--gold-light);
+}
+#profile-progress.complete { color: #a5dbba; }
+.profile-track { display: flex; gap: 4px; margin-top: 4px; }
+.profile-track i { flex: 1; height: 3px; border-radius: 2px; background: #414146; }
+.profile-track i.done { background: currentColor; }
+#profile-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+#profile-tabs button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 9px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+  color: var(--body);
+  background: #202125;
+  border: 1px solid #37383c;
+  border-radius: 8px;
+}
+#profile-tabs button:hover { border-color: #806741; color: var(--gold-light); }
+#profile-tabs button[aria-selected="true"] {
+  border-color: #b58f57;
+  background: linear-gradient(110deg,#393025,#28241e);
+  color: var(--gold-light);
+}
+.profile-number {
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold);
+  opacity: .85;
+}
+#profile-tabs small {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 400;
+  color: #b6b7bf;
+}
+#profile-tabs [data-status="confirmed"] small { color: #a5dbba; }
+#profile-tabs :is([data-status="pending"],[data-status="busy"]) small { color: var(--gold); }
+#profile-panel, #profile-panel .field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+#profile-panel .field { margin: 12px 0 0; }
+.profile-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 8px; }
+#profile-label { font-size: 15px; color: var(--text); }
+#profile-edited { font-size: 12px; color: var(--muted); }
+#profile-research { margin-left: auto; min-height: 32px; font-size: 13px; gap: 5px; }
+#profile-research .glyph { width: 16px; height: 16px; }
+#profile-text { flex: 1 0 auto; min-height: 128px; }
+#profile-text:disabled { opacity: 1; cursor: not-allowed; }
+#profile-text:read-only:not(:disabled) { border-color: var(--gold-edge); }
+#profile-sources {
+  margin-top: 8px;
+  max-height: 112px;
+  overflow: auto;
+  padding: 3px;
+}
+#profile-sources button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  min-height: 34px;
+  font-size: 13px;
+  color: var(--gold);
+  text-align: left;
+}
+#profile-sources .glyph { width: 15px; height: 15px; }
+#profile-sources :is(span,small) { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#profile-sources small { margin-left: auto; max-width: 42%; font-size: 12px; color: var(--muted); }
+#profile-sources button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+#profile-sources button:focus-visible { outline-offset: 0; }
+.profile-actions { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+#profile-note { flex: 1; color: var(--muted); font-size: 13px; line-height: 1.6; text-wrap: pretty; }
+#profile-confirm { flex: none; }
+@container profile (max-width: 485px) {
+  #profile-tabs button { padding: 10px; gap: 6px; }
+  .profile-number { display: none; }
+}
+@container profile (max-width: 390px) {
+  #profile-tabs button { flex-direction: column; align-items: flex-start; gap: 2px; }
+  #profile-tabs small { margin-left: 0; }
+}
+@container profile (max-width: 325px) {
+  #company-profile .card-heading { gap: 6px; }
+  #profile-heading { font-size: 16px; }
+  #profile-progress { font-size: 12px; }
+  #profile-tabs button { font-size: 13px; padding: 8px 6px; }
+  #profile-label { font-size: 14px; }
+  #profile-edited { display: none; }
+  .profile-actions { flex-direction: column; align-items: stretch; }
+}
+
+#profile-subject { overflow-wrap:anywhere; color:var(--gold-light); margin:0 0 12px; }
 :root{--skyline:url("data:image/webp;base64,UklGRg6tAQBXRUJQVlA4IAKtAQBwsgSdASp8CNQCPi0WiEMhoSETb+wIGALEtLd///aH1bNeU1rGwhK99Kc/r/bczPH7TX0PI/c4vntzRuQPLMPntbZ3259yPxf6D0hugfLeP1/h7Ovlf+r5Mftf8556f9n/8P9T\
 /tfhT/a/8d/7v8x+//0Df2f/M/sn/nPgr/vv2n/4vw1/tv+5/bT/b/Ab+g/4j/5/63/jf//5i/+r+4X/N+Ev+C/3H7h/9L5B/7R/t//x7WH/o//P/r+EH+8/9P/9f8X4Ef6h/qf/t7TX/h/cz/h///6Yf8d/2/3H\
 +Cv/Df9P//f8v/w/AB/9/bS/gH/96ufwL//epj4l/tf6v8vPO/8j+bfxH9t/zH+y/v37j/Zv9rf6/+q9qfsf89/z/9Z6ify/8A/nv71/nP+Z/gf3q+X/+N/oP9H/6f8p6M/nf79/w/8d/qf+1/pv3P+wX8h/oH+K\
@@ -1591,8 +1724,10 @@ zARusZLqvACRrt/79sHoAKsuwoOx9CO9zyCkzv+bIMlnQATfl/2WYseonNocKjL8GXWv/5MAuRWJA6Hy
           <div class="notice" id="lookup-info" role="status" hidden></div>
           <label class="field"><span>官网或所在地 <em>选填</em></span><input id="identity" data-field maxlength="400" placeholder="https://… 或城市名"></label>
           <div class="dates"><label class="field">目标市场<input data-field id="market" maxlength="60" placeholder="日本"></label><label class="field">对接模式<select id="mode" data-field><option>企业直访</option><option>机构引荐</option></select></label></div>
-          <div class="divider"></div>
-          <h3><svg class="glyph" aria-hidden="true"><use href="#g-user"/></svg>我方服务与联系人</h3>
+        </article>
+        <div id="company-profile"></div>
+        <article class="card research-supplement">
+          <div class="card-heading"><svg class="glyph" aria-hidden="true"><use href="#g-user"/></svg><h2>我方服务与联系人</h2></div>
           <label class="field">我方业务及服务能力<textarea data-field id="ability" rows="2" placeholder="产品、可交付的服务、案例与限制"></textarea></label>
           <label class="field">拟对接人及职务<input id="contact" data-field maxlength="400" placeholder="姓名、部门、职务或公开联系人线索"></label>
           <details class="actual"><summary>联系依据与已确认对接人</summary>
@@ -1602,7 +1737,7 @@ zARusZLqvACRrt/79sHoAKsuwoOx9CO9zyCkzv+bIMlnQATfl/2WYseonNocKjL8GXWv/5MAuRWJA6Hy
           <label class="field">联系依据及公开渠道<textarea id="contactSource" data-field rows="2" placeholder="公开出处、办公电话或转接方式"></textarea></label>
           <label class="field">已确认对接人<input id="confirmed" data-field maxlength="400" placeholder="仅填本人或机构已确认的对接安排"></label></details>
         </article>
-        <article class="card result">
+        <article class="card result research-original">
           <div class="card-heading"><svg class="glyph" aria-hidden="true"><use href="#g-file"/></svg><h2>企业调查报告</h2><span class="editable"><svg class="glyph" aria-hidden="true"><use href="#g-edit"/></svg>可编辑</span></div>
           <div class="auto-result" id="auto-result" hidden>
             <div class="row"><strong id="auto-summary"></strong><button id="auto-undo" class="link" hidden>恢复上版</button></div>
@@ -1610,7 +1745,8 @@ zARusZLqvACRrt/79sHoAKsuwoOx9CO9zyCkzv+bIMlnQATfl/2WYseonNocKjL8GXWv/5MAuRWJA6Hy
           </div>
           <div class="row report-controls"><button class="button secondary" id="read-report">查看完整报告</button><button class="button ghost" id="save-report">导出 Word</button><button class="button ghost" id="save-pdf">PDF</button></div>
           <div class="notice" id="mismatch" hidden>主体已更改，请重新核查资料和出处后再出报告。</div>
-          <label class="field">调查正文<textarea id="background" data-field rows="7" placeholder="输入公司名称，开始背调即可自动生成报告。也可在这里补充资料。&#10;&#10;请区分公开事实、对方自述与待验证的线索。"></textarea></label>
+          <p class="hint">完整报告保留调查原文。核对或修订单项资料时，请使用上方的「对方公司资料」。</p>
+          <label class="field">原始调查正文<textarea id="background" data-field rows="7" placeholder="输入公司名称，开始背调即可自动生成报告。也可在这里补充资料。&#10;&#10;请区分公开事实、对方自述与待验证的线索。"></textarea></label>
           <label class="field">来源链接与日期<textarea id="sources" data-field rows="3" placeholder="来源标题、网址、发布时间及核对日期"></textarea></label>
           <details id="source-panel"><summary id="source-count">打开原始资料</summary><div id="source-list"></div></details>
           <p id="missing" hidden class="notice">未附来源链接，以下判断需进一步核实。</p>
@@ -1619,6 +1755,7 @@ zARusZLqvACRrt/79sHoAKsuwoOx9CO9zyCkzv+bIMlnQATfl/2WYseonNocKjL8GXWv/5MAuRWJA6Hy
       <section id="stage1" class="grid" hidden>
         <article class="card">
           <div class="card-heading"><svg class="glyph" aria-hidden="true"><use href="#g-case"/></svg><h2>我方能提供什么</h2></div>
+          <div id="profile-context" class="notice" hidden><span id="profile-context-text"></span> <button class="link" data-stage="0">返回核对</button></div>
           <label class="field">我方业务及服务能力<textarea id="ability-review" rows="4" placeholder="与第一步同步"></textarea></label>
           <label class="field">希望推进的项目<textarea data-field id="goal" rows="3" placeholder="例如，争取一次小范围试用"></textarea></label>
           <button id="analyze" class="button primary"><svg class="glyph" aria-hidden="true"><use href="#g-focus"/></svg>生成三项需求分析</button>
@@ -1716,11 +1853,22 @@ zARusZLqvACRrt/79sHoAKsuwoOx9CO9zyCkzv+bIMlnQATfl/2WYseonNocKjL8GXWv/5MAuRWJA6Hy
     </main>
   </div>
   <dialog id="reader"><div class="card-heading"><h2>企业信息调查</h2><button class="link" data-close>关闭 ✕</button></div><div class="read-layout"><div id="outline"></div><article class="paper" id="paper"></article></div><div class="row end"><button id="read-copy" class="button ghost">复制全文</button><button id="read-pdf" class="button ghost">打印 / PDF</button><button id="read-docx" class="button primary">导出 Word</button></div></dialog>
+  <dialog id="profile-preview" aria-labelledby="profile-preview-title">
+    <h2 id="profile-preview-title"></h2>
+    <p id="profile-preview-company"></p>
+    <div class="profile-compare">
+      <section><h3>当前资料</h3><p id="profile-existing"></p><div class="refs" id="profile-old-links"></div></section>
+      <section><h3>本次调查</h3><p id="profile-proposed"></p><div class="refs" id="profile-new-links"></div></section>
+    </div>
+    <p class="hint">采纳后只替换这一项，需重新确认。其他三项和调查原文保持不变。</p>
+    <div class="row end"><button type="button" class="button ghost" id="profile-keep" autofocus>保留当前项</button><button type="button" class="button primary" id="profile-apply">采纳新资料</button></div>
+  </dialog>
   <dialog id="confirm"><h2 id="question"></h2><p id="detail"></p><div class="row end"><button class="button ghost" id="cancel" autofocus>取消</button><button id="ok" class="button primary">确认</button></div></dialog>
   <dialog id="options" aria-labelledby="options-title">
     <div class="card-heading"><h2 id="options-title">工作台使用说明</h2><button class="link" data-close>关闭 ✕</button></div>
     <h3>01　从公司名称开始</h3>
     <p class="hint">输入公司全称或品牌简称，可补充官网或注册城市。已有报告时，直接输入另一家公司并开始背调，原项目会保留。</p>
+    <p class="hint">在「对方公司资料」中逐项查看来源、修订和确认。后续分析引用已确认项，修改后要重新确认。点「重新调查」可对照新旧资料，采纳仅替换当前项。整份深搜保留已确认和手改项，原始调查正文另存。「恢复上版」会一起恢复上版核对状态。</p>
     <p class="hint" id="agent-help" hidden>输入公司名，点「日报codex 深搜」或按回车。此功能需同机运行「日报codex」背调沙盒并登录 ChatGPT。请允许本站弹出本机进度窗口。通过沙盒检查后，仅提交公司名、选填的官网域名或城市及目标市场，使用当前账号额度。关闭进度窗口即取消。</p>
     <p class="hint">深搜检索公开网页，核对主体、业务、经营动向、海外布局、公开需求、风险和对接线索。付费、需登录或未公开的材料可能无法获取。请通过报告中的编号复核原文。更新已有报告后可点「恢复上版」。</p>
     <p class="hint">「网页查证」独立运行，使用企业名称及公开编号，按规则核查主体、并表关系、上市公司股东披露、公开业务资料和对接渠道，无需安装、登录或调用 Codex。深搜失败时不会自动改用网页查证。</p>
@@ -1842,11 +1990,205 @@ const LegacyRecords = (() => {
   return {blank, normalize, switchCount, hasData, setField, changeRecordType, FIELDS, VISIT, MAX_TEXT};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = LegacyRecords;
+// ── profile.js ──
+'use strict';
+// Four independent reviews. A saved card owns the evidence from the search that
+// produced it, even after a later search changes the numbering of the full report.
+const CompanyProfile=(()=>{
+  const labels=Object.freeze({history:'公司沿革',ownership:'实控人与股权结构',business:'主营业务',features:'企业特点'});
+  const keys=Object.freeze(Object.keys(labels));
+  const limit=12000;
+  const blank=()=>({text:'',sources:'',confirmed:false,edited:false});
+  const original=p=>({background:p.background||'',sources:p.sources||''});
+  const empty=()=>({background:'',sources:''});
+  const same=(a,b)=>a.trim().normalize('NFKC').toLowerCase()===b.trim().normalize('NFKC').toLowerCase();
+  const matches=p=>!!p.company?.trim()&&(!p.subject||same(p.subject,p.company))&&
+    (!p.companyProfile||same(p.companyProfile.subject,p.company));
+  const has=p=>!!p.companyProfile&&matches(p);
+  const checkKey=k=>{if(!keys.includes(k))throw Error('请指定公司沿革、实控人与股权结构、主营业务或企业特点。');};
+  function checkCompany(p){
+    if(!matches(p))throw Error('请核对公司名称与调查主体，避免混用不同公司的资料。');
+  }
+  function field(s,max){
+    if(typeof s!=='string'||s.length>max)throw Error('公司核对资料格式错误或超过长度限制。');
+    return s;
+  }
+  function canConfirm(value){
+    return typeof value==='string'&&value.split(/\r?\n/).some(line=>{
+      const t=line.replace(/\[\d{1,5}\]/g,'').trim();
+      if(!t||/^(?:资料缺口|证据缺口|待补证据|核验说明|来源待核实)\s*(?:[｜|：:]|$)/.test(t))return false;
+      const content=t.replace(/^[^｜|：:]{1,32}[｜|：:]/,'').trim();
+      return !/^(?:待核实|待确认|待补充|暂无资料|未取得资料|未披露|无|暂无|不详|未知)[。！]?$/.test(content)&&/[\p{L}\p{N}]/u.test(content);
+    });
+  }
+  // Imports are data only. Keep named fields and validate each primitive instead
+  // of trusting arbitrary object properties from another machine.
+  function clean(raw){
+    if(raw==null)return undefined;
+    if(typeof raw!=='object'||Array.isArray(raw))throw Error('公司核对资料须为单个公司档案。');
+    const out={subject:field(raw.subject,400).trim(),legalName:field(raw.legalName??'',400).trim()};
+    if(!out.subject)throw Error('公司核对资料缺少主体。');
+    for(const k of keys){
+      const x=raw[k];
+      if(!x||typeof x.confirmed!=='boolean'||typeof x.edited!=='boolean')throw Error('请检查公司核对资料中的确认状态。');
+      out[k]={text:field(x.text,limit),sources:field(x.sources,120000),confirmed:x.confirmed&&canConfirm(x.text),edited:x.edited};
+    }
+    return out;
+  }
+  const citation=/\[(\d{1,5})\]/g;
+  function sourceIndex(sources){
+    const map=new Map();
+    for(const line of sources.split(/\r?\n/)){
+      const row=line.trim().match(/^\[(\d{1,5})\]\s*(.+)$/);
+      if(!row)continue;
+      const [,id,detail]=row;
+      // A duplicated source number with conflicting entries is never guessed.
+      map.set(id,map.has(id)&&map.get(id)!==detail?null:detail);
+    }
+    return map;
+  }
+  function cited(text,sources){
+    const refs=new Set(Array.from(text.matchAll(citation),m=>m[1]));
+    return [...sourceIndex(sources)].filter(([id,line])=>line&&refs.has(id))
+      .map(([id,line])=>'['+id+'] '+line).join('\n');
+  }
+  function card(text,sources){
+    return {...blank(),text:field(text,limit),sources:cited(text,field(sources,120000))};
+  }
+  // Legacy dossiers are read without changing their contents, statuses or use
+  // downstream. Only a deliberate edit, confirmation or AI result starts a review.
+  function extract(body){
+    const rows=Object.fromEntries(keys.map(k=>[k,[]]));
+    let section='',summary='';
+    for(const raw of body.split(/\r?\n/)){
+      const line=raw.trim(),heading=line.match(/^([一二三四五六七八九十]+)、/);
+      if(heading){section=heading[1];continue;}
+      if(/^(?:资料来源|来源与检索说明|来源索引)$/.test(line))break;
+      if(!line||line.length>limit||/^(?:\[|https?:|资料缺口|建议|核验说明|核对|拜访|首访|我方|拟对接|待验证|联系|公开对接|公开转接|能力核查建议|能力待核实|能力证据｜尚缺|尚缺完整|服务边界|客户核对|近期动向｜(?:没有|未)|机构协作｜)/.test(line))continue;
+      if(section&&!['一','二','三','四'].includes(section))continue;
+      if((!section||section==='二')&&/成立|创立|创办|设立于|前身|更名|曾用名|改制|沿革|重组|并购|转为|改组|上市日|上市时间|发展历程/.test(line))rows.history.push(line);
+      // The built-in report also lists companies in which the subject invests.
+      // Those entries do not establish who owns or controls the subject.
+      if((!section||section==='二')&&!/被投资企业的产品|对外持股|对外投资｜/.test(line)&&
+         /股权|持股|股东|控股|实控人|实际控制|控制权|出资人|出资比例/.test(line))rows.ownership.push(line);
+      if(section==='一'&&/^(?:主营|业务摘要|业务判断)/.test(line)&&/\[\d+\]/.test(line))summary=line;
+      if(section==='三'||!section&&/^(?:主营|业务范围|核心业务|业务内容|产品与服务|经营范围)/.test(line))rows.business.push(line);
+      if(section==='四'||!section&&/^(?:企业特点|企业特色|公司特点|优势|核心能力|核心优势|产品优势|竞争优势|技术优势|业务特点)/.test(line))rows.features.push(line);
+    }
+    if(summary&&!rows.business.length)rows.business.push(summary);
+    return Object.fromEntries(keys.map(k=>{
+      let text='';
+      for(const line of new Set(rows[k])){
+        if(text.length+line.length+1>limit)break;
+        text+=(text?'\n':'')+line;
+      }
+      return [k,text];
+    }));
+  }
+  function get(p,k){
+    checkKey(k);
+    if(!matches(p))return blank();
+    if(!p.companyProfile)return card(extract(p.background||'')[k],p.sources||'');
+    const row=p.companyProfile[k];
+    return {...row,sources:cited(row.text,row.sources)};
+  }
+  function snapshot(p){
+    checkCompany(p);
+    if(p.companyProfile)return {...p.companyProfile};
+    const drafts=extract(p.background||'');
+    const out={subject:p.company.trim(),legalName:(p.agentName||'').trim()};
+    for(const k of keys)out[k]=card(drafts[k],p.sources||'');
+    return out;
+  }
+  function edit(p,k,text){
+    checkKey(k);
+    const profile=snapshot(p);
+    if(profile[k].text===text)return;
+    profile[k]={...profile[k],text:field(text,limit),confirmed:false,edited:true};
+    p.companyProfile=profile;
+  }
+  function confirm(p,k,value=true){
+    checkKey(k);
+    const profile=snapshot(p);
+    if(typeof value!=='boolean'||value&&!canConfirm(profile[k].text))throw Error('请先补充可核对的资料，再确认本项。');
+    if(value===profile[k].confirmed)return;
+    profile[k]={...profile[k],confirmed:value};
+    p.companyProfile=profile;
+  }
+  function ingest(p,result,focus=''){
+    checkCompany(p);
+    if(focus)checkKey(focus);
+    if(result.focus&&focus!==result.focus)throw Error('返回的调查项目不符，已保留原稿。');
+    if(!focus&&!result.profile&&!p.companyProfile)return;
+    const profile=snapshot(p);
+    const legal=field(result.legalName??'',400).trim();
+    if(legal&&profile.legalName&&!same(profile.legalName,legal))throw Error('法定名称与原调查不符，请核对主体后另建项目。');
+    if(legal)profile.legalName=legal;
+    const drafts=focus?null:extract(result.body||'');
+    for(const k of focus?[focus]:keys){
+      if(!focus&&(profile[k].confirmed||profile[k].edited))continue;
+      const value=result.profile?.[k]??drafts?.[k]??'';
+      const next=card(value,result.sources||'');
+      if(focus&&(!canConfirm(next.text)||!next.sources))throw Error('本项未取得可追溯的新资料，保留原稿。');
+      profile[k]=next;
+    }
+    p.companyProfile=profile;
+  }
+  // Preserve every original report number. Translate per-card numbers only in
+  // the combined output. A stale or missing link cannot borrow another card's URL.
+  function compose(p,confirmedOnly){
+    if(!p.companyProfile)return original(p);
+    if(!has(p))return empty();
+    const report=original(p);
+    // Keep original IDs reserved even in the shorter working copy. For example,
+    // a reference in an existing contact note must not point at a newer search.
+    const used=new Set(Array.from([report.background,report.sources,p.contactSource].join('\n').matchAll(citation),m=>m[1]));
+    const numbers=new Map(),added=[],blocks=[];
+    for(const [id,detail] of sourceIndex(report.sources))if(detail)numbers.set(detail,id);
+    const included=confirmedOnly?new Set():new Set(numbers.keys());
+    let next=1;
+    function renumber(row){
+      const index=sourceIndex(row.sources);
+      return row.text.trim().replace(citation,(_,id)=>{
+        const detail=index.get(id);
+        if(!detail)return '（来源 '+id+' 待核）';
+        if(!numbers.has(detail)){
+          while(used.has(String(next)))next++;
+          numbers.set(detail,String(next));
+          next++;
+        }
+        if(!included.has(detail)){
+          included.add(detail);
+          added.push('['+numbers.get(detail)+'] '+detail);
+        }
+        return '['+numbers.get(detail)+']';
+      });
+    }
+    for(const k of keys){
+      const item=p.companyProfile[k];
+      if(confirmedOnly&&!item.confirmed)continue;
+      const state=item.confirmed?'已确认':canConfirm(item.text)?'待确认':'待补充';
+      const status=state+(item.edited?'，人工修订':'');
+      const heading=confirmedOnly?'一二三四'[blocks.length]+'、'+labels[k]+'（'+status+'）':labels[k]+'｜'+status;
+      blocks.push(heading+'\n'+(renumber(item)||'资料缺口｜暂无可核对的内容。'));
+    }
+    if(!blocks.length)return empty();
+    if(!confirmedOnly){
+      blocks.unshift('企业资料核对｜'+(p.companyProfile.legalName||p.companyProfile.subject)+'　已确认 '+
+        keys.filter(k=>p.companyProfile[k].confirmed).length+' / 4 项');
+      if(report.background.trim())blocks.push('原始调查报告｜以下保留调查原文。后续分析仅采用上方已确认项。',report.background);
+    }
+    return {background:blocks.join('\n\n'),sources:[!confirmedOnly&&report.sources,...added].filter(Boolean).join('\n')};
+  }
+  return Object.freeze({keys,labels,limit,canConfirm,has,clean,get,edit,confirm,ingest,
+    dossier:p=>compose(p,false),context:p=>compose(p,true)});
+})();
+if(typeof module!=='undefined')module.exports=CompanyProfile;
 // ── records.js ──
 'use strict';
 const Records = (() => {
   const legacy = typeof module !== 'undefined' ? require('./legacy.js') : LegacyRecords;
-  const more=['market','mode','address','booking','subject','confirmed','contactSource','team','contactPage'];
+  const more=['market','mode','address','booking','subject','confirmed','contactSource','team','contactPage','agentSummary','agentName'];
   const extra=['alternateDaily','actualCity','actualObject','actualContact','morning','afternoon','amTime','pmTime','met','actualPlace','insight','visits','change','theme'];
   const dayFields = [...extra,'work','feedback','outcome','next','daily'];
   const fields = ['company','identity','contact','ability','goal','background','sources','analysis','entry','city','start','end','day','requirements','summary',...dayFields];
@@ -1859,6 +2201,15 @@ const Records = (() => {
   }
   const create = () => ({version:2,selected:0,projects:[blank()]});
   const view = p => ({...p,plan:p.plans[p.count]});
+  function review(){
+    if(typeof CompanyProfile!=='undefined')return CompanyProfile;
+    if(typeof module!=='undefined'){
+      try{return require('./profile.js');}
+      catch(e){if(e.code!=='MODULE_NOT_FOUND')throw e;}
+    }
+    return null;
+  }
+  const working=p=>p.companyProfile?{...view(p),...review()?.context(p)}:view(p);
   const invalid = msg=>{throw new Error(msg||'请使用有效的拜访有方资料文件。');};
   function clean(x,k) {
     if(typeof x!=='string'||x.length>(['company','identity','contact','city'].includes(k)?400:120000)) invalid('资料字段缺失或过长。');
@@ -1909,9 +2260,12 @@ const Records = (() => {
     const p=blank();
     for(const k of [...fields,...more])p[k]=clean(extra.includes(k)||more.includes(k)?raw[k]??p[k]:raw[k],k);
     if(!['机构引荐','企业直访'].includes(p.mode)) invalid('请检查对接模式。');
+    const profiles=(raw.companyProfile!=null||raw.researchBackup?.companyProfile!=null)&&review();
+    if(raw.companyProfile!=null&&profiles)p.companyProfile=profiles.clean(raw.companyProfile);
     if(raw.researchBackup&&typeof raw.researchBackup==='object'){
       const b=raw.researchBackup;
       p.researchBackup=Object.fromEntries(['background','sources','subject','contact','contactSource','company','suggestedContact','suggestedSource'].map(k=>[k,clean(b[k]??'',k)]));
+      if(b.companyProfile!=null&&profiles)p.researchBackup.companyProfile=profiles.clean(b.companyProfile);
     }
     p.count=raw.count;
     p.dailyMode=raw.dailyMode??'context';
@@ -1925,6 +2279,7 @@ const Records = (() => {
     if(raw.dailyMode==null)for(const row of [p,...p.logs])row.alternateDaily=row.daily;
     if(new Set(p.logs.map(r=>r.day)).size!==p.logs.length) invalid('文件含有同日多份日报，请核对。');
     p.sample=raw.sample||/【(?:模拟资料|模拟案例|虚构教学示例|课堂模拟记录)/.test([p.background,p.feedback,p.daily,p.legacyDaily,p.alternateDaily,p.plans[5],p.plans[10],...p.logs.flatMap(r=>[r.daily,r.legacyDaily,r.alternateDaily])].join('\n'));
+    if(p.companyProfile&&profiles.keys.some(k=>/【(?:模拟资料|模拟案例|虚构教学示例|课堂模拟记录)/.test(p.companyProfile[k].text)))p.sample=true;
     return p;
   }
   function normalize(raw) {
@@ -1942,7 +2297,7 @@ const Records = (() => {
     if(raw?.version!==2||!Array.isArray(raw.projects)||!raw.projects.length||!Number.isInteger(raw.selected)||!raw.projects[raw.selected]) invalid();
     return {version:2,selected:raw.selected,projects:raw.projects.map(project)};
   }
-  return {blank,create,view,today,normalize,project,archive,selectDay,dayFields,isOldDaily,switchDailyMode};
+  return {blank,create,view,working,today,normalize,project,archive,selectDay,dayFields,isOldDaily,switchDailyMode};
 })();
 if(typeof module!=='undefined') module.exports=Records;
 // ── daily-context.js ──
@@ -2790,11 +3145,19 @@ const Business=(()=>{
   const future=['返程后1周内，核实意向、业务阶段及资料缺口，确认对接人与信息使用权限。','返程后2至3周，商谈研究范围、交付标准、周期、报价及双方分工。','返程后约1个月，在正式委托和授权落实后启动执行，条件未满足则暂缓。'];
   const focus=['市场进入及产品本地化','投资环境、市场准入与经营落地','产业采购与供应链研究'];
   const evidence=(p,re)=>{
-    const lines=text(p.background).split('\n').map(s=>s.trim()).filter(s=>s&&!/未核实|未取得|待核实|待确认|待验证|建议|判断｜|风险|推测|需核对|暂无|没有|不能|未发现|检索日期|未匹配|取得线索|访问未完成|未确认|未找到|引荐授权|^([一二三四五六七八九十]、|https?:)/.test(s));
-    const s=lines.find(s=>re.test(s)&&/^(?:主营业务|业务摘要|公司披露|行业分类)｜/.test(s))||lines.find(s=>re.test(s)&&!/(?:核实问题|首访问题|资料缺口|优先联系|我方能力|口径说明|跟进行动|主体边界|核查范围|地点核对|拟对接岗位|客户核对|服务边界|拜访)/.test(s))||lines.find(s=>/业务范围|主营|服务对象|业务专长|服务领域/.test(s));
+    const lines=text(p.background).split('\n').map(s=>s.trim()).filter(s=>s&&!/未核实|未取得|待核实|待确认|待验证|建议|判断｜|风险|推测|需核对|暂无|没有|不能|未发现|检索日期|未匹配|取得线索|访问未完成|未确认|未找到|引荐授权|^([一二三四五六七八九十]、|https?:|资料缺口|证据缺口|待补证据|核验说明)/.test(s));
+    const s=lines.find(s=>re.test(s)&&/^(?:主营业务|业务摘要|公司披露|行业分类)｜/.test(s))||lines.find(s=>re.test(s)&&!/(?:核实问题|首访问题|资料缺口|优先联系|我方能力|口径说明|跟进行动|主体边界|核查范围|地点核对|拟对接岗位|客户核对|服务边界|拜访)/.test(s))||lines.find(s=>/业务范围|主营|服务对象|业务专长|服务领域/.test(s))||confirmedBusiness(p,lines);
     if(!s)return '资料不足，需补充目标业务说明或实际案例后再判断。';
-    return cut(s.replace(/\s*\[\d+\]\s*$/,''),115)+(s.match(/\[\d+\]/g)?.join('')||'（录入资料，来源待复核）');
+    const refs=[...new Set(s.match(/\[\d+\]/g))].join('');
+    return cut(s.replace(/\s*\[\d+\]/g,''),115)+(refs||'（录入资料，来源待复核）');
   };
+  // Reviewed rows may be labelled by provenance alone (e.g. 机构自述).
+  // Use their working-copy references, never the card's private numbering.
+  function confirmedBusiness(p,lines){
+    if(!p.companyProfile?.business.confirmed)return;
+    const section=text(p.background).split(/^[一二三四]、主营业务（已确认.*）$/m)[1];
+    return section?.split(/^[一二三四]、/m,1)[0].split('\n').map(s=>s.trim()).find(s=>lines.includes(s));
+  }
   function hypotheses(p){
     const m=region(p),owner=org(p)?'机构服务的企业':'目标企业';
     return [
@@ -3068,6 +3431,14 @@ const Business=(()=>{
       '九、总结',has?'当前以日报所列工作及可追溯成果为限。后续推进取决于资料核实和双方确认。':'现阶段仅有准备材料。待出差结束并逐日核实记录后，更新实际成果和后续安排。'].filter(Boolean).join('\n');
   }
   function dossier(p){
+    if(p.companyProfile){
+      let profile=typeof CompanyProfile!=='undefined'?CompanyProfile:null;
+      if(!profile&&typeof module!=='undefined'){
+        try{profile=require('./profile.js');}
+        catch(e){if(e.code!=='MODULE_NOT_FOUND')throw e;}
+      }
+      if(profile)p={...p,...profile.dossier(p)};
+    }
     if(!text(p.background))return '';
     return [liaison(p),p.background,p.sources?(p.background.includes('一、')?'十、来源与检索说明':'资料来源')+'\n'+p.sources:'来源待核实'].join('\n\n');
   }
@@ -3376,7 +3747,7 @@ const ChatDays=(()=>{
     const R=records(),copy=R.project(project);
     if(!Array.isArray(items))throw Error('请核对待写入的日报。');
     if(!items.length)return copy;
-    const p=R.view(copy),allowed=new Set(available(p));
+    const p=R.working(copy),allowed=new Set(available(p));
     // 先完整验证，再写副本。未选中的日期、当前正在编辑的实录、另一模式的手稿不变。
     const updates=items.map(({day,text})=>{
       if(!allowed.delete(day))throw Error('日期重复、超出行程或已有原稿，未写入 '+day+'。');
@@ -5584,8 +5955,10 @@ window.BuiltinAgent=(()=>{
   const local='http://127.0.0.1:18736';
   const available=location.origin==='https://weilan.com-intro.com'&&window.top===window;
   const sandbox='日报codex';
+  const topics={history:'公司沿革',ownership:'实际控制人与股权结构',business:'主营业务',features:'企业特点'};
   const disconnected=()=>Object.assign(Error('未连接「日报codex」沙盒，未发送公司资料。请在本机启动背调服务并允许本站弹出进度窗口，也可单独选择网页查证。'),{code:'disconnected'});
-  function publicFields({name,identity,market,sample}){
+  function publicFields({name,identity,market,sample,focus}){
+    if(focus!==undefined&&(typeof focus!=='string'||!Object.hasOwn(topics,focus)))throw Error('请选择有效的调查项。');
     if(sample!==false||typeof name!=='string'||typeof identity!=='string'||typeof market!=='string'||
        !Investigate.nameOK(name)||/【模拟|模拟(?:资料|案例|公司)|虚构教学/.test(name))throw Error('请填写真实企业名称。模拟项目无法联网。');
     const privateData=/密码|口令|密钥|证件号|身份证|账号|手机号|联系人|邮箱|电话|(?:\d[ .-]?){11}|(?:^|\b)(?:sk-|bearer\s)/i;
@@ -5601,12 +5974,12 @@ window.BuiltinAgent=(()=>{
         identity=u.hostname;
       }catch{throw Error('官网或所在地只填写公开域名或城市，请移除网址中的参数与账号。');}
     }
-    return {name,identity,market,sample:false};
+    return {name,identity,market,sample:false,...(focus?{focus}:{})};
   }
-  function checked(r,name){
+  function checked(r,name,focus){
     if(r?.error)throw Object.assign(Error(String(r.error).slice(0,650)),{code:r.code});
     const invalid=()=>{throw Error('报告主体或来源无法核对，本次未写入。');};
-    if(!r||!Number.isSafeInteger(r.count)||r.count<1)invalid();
+    if(!r||!Number.isSafeInteger(r.count)||r.count<1||r.focus!==focus)invalid();
     const result={count:r.count};
     for(const key of ['body','sources','contact','contactSource','summary','legalName']){
       if(typeof r[key]!=='string'||r[key].length>120000)invalid();
@@ -5617,16 +5990,36 @@ window.BuiltinAgent=(()=>{
     if(result.contact.length>400||!result.legalName||result.body.split('\n',1)[0]!==heading||
         sources.length!==result.count||
         sources.some((s,i)=>!s.startsWith('['+(i+1)+'] ')||!/｜https?:\/\/\S+$/i.test(s)))invalid();
+    if(focus||r.profile!==undefined){
+      result.profile={};
+      if(focus)result.focus=focus;
+      for(const key of focus?[focus]:Object.keys(topics)){
+        const text=r.profile?.[key];
+        if(typeof text!=='string'||!text.trim()||text.length>12000)invalid();
+        let supported=false;
+        for(const line of text.split('\n')){
+          const gap=line.startsWith('资料缺口｜');
+          const refs=[...line.matchAll(/\[(\d+)\]/g)];
+          if(refs.some(m=>Number(m[1])<1||Number(m[1])>result.count))invalid();
+          if(!gap){
+            if(!/^(?:公开事实|机构自述|第三方披露)｜.+\[\d+\]$/.test(line))invalid();
+            supported=true;
+          }
+        }
+        if(!supported&&(focus||key==='business'))invalid();
+        result.profile[key]=text;
+      }
+    }
     if(!result.body.includes('调查方式｜日报codex'))result.body=result.body.replace('\n','\n调查方式｜日报codex 联网深搜\n');
     if(result.body.length>120000)invalid();
     result.status='日报codex 深搜 · '+result.legalName;
-    result.outcome='日报codex 深搜完成。';
+    result.outcome=focus?'日报codex 已复查「'+topics[focus]+'」。':'日报codex 深搜完成。';
     return result;
   }
-  function research({name,identity,market,sample},signal,progress){
+  function research({name,identity,market,sample,focus},signal,progress){
     return new Promise((resolve,reject)=>{
       if(!available||sample!==false||signal.aborted)return reject(Error('当前项目无法启动智能背调。'));
-      const request=publicFields({name,identity,market,sample});
+      const request=publicFields({name,identity,market,sample,focus});
       const id=Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
       const child=window.open(local+'/#'+id,'_blank','popup,width=510,height=550');
       if(!child)return reject(Error('未能打开进度窗口。请允许本站弹出窗口后重试，或改用网页查证。'));
@@ -5661,6 +6054,8 @@ window.BuiltinAgent=(()=>{
             return finish(disconnected());
           if(!e.data.ready)
             return finish(Object.assign(Error('「日报codex」沙盒暂未就绪。请确认本机服务和 ChatGPT 登录后重试，未发送公司资料。'),{code:'login'}));
+          if(focus&&e.data.profileVersion!==1)
+            return finish(Object.assign(Error('本机「日报codex」暂不支持单项复查，请更新专用服务后重试。未发送公司资料。'),{code:'unsupported'}));
           if(signal.aborted||child.closed)return finish(disconnected());
           clearTimeout(limit);
           try{child.postMessage({type:'bf:start',id,request},local);}catch{return finish(disconnected());}
@@ -5669,7 +6064,7 @@ window.BuiltinAgent=(()=>{
         }else if(type==='bf:progress'&&typeof e.data.progress?.stage==='string'){
           progress(e.data.progress);
         }else if(type==='bf:result'){
-          try{finish(null,checked(e.data.result,name));}catch(err){finish(err);}
+          try{finish(null,checked(e.data.result,name,focus));}catch(err){finish(err);}
         }
       }
       window.addEventListener('message',receive);
@@ -5678,6 +6073,276 @@ window.BuiltinAgent=(()=>{
     });
   }
   window.WebAgent=Object.freeze({available,research});
+})();
+// ── profile-ui.js ──
+'use strict';
+
+const ProfileUI = (() => {
+  const scopes = {
+    history: '按时间记录成立、更名、重组与重要业务转折，注明发生年份和来源。',
+    ownership: '列出主要股东、持股比例与实际控制关系。未披露的部分请注明待核实。',
+    business: '概括核心产品或服务、主要客户群、业务地区与收入来源。',
+    features: '结合公开案例、资质或数据说明企业的差异化优势。请将推测单独标注。'
+  };
+  const icon = name => `<svg class="glyph" aria-hidden="true"><use href="#g-${name}"/></svg>`;
+
+  // Imported archives may bypass the desktop agent's source validation.
+  function reference(line) {
+    const match = line.match(/^\[(\d{1,5})\](.*?)(https?:\/\/[^\s｜|]{1,1900})$/i);
+    if (!match) return null;
+    try {
+      if (/[<>\\"\x00-\x1f\u202a-\u202e\u2066-\u2069]/.test(match[3])) return null;
+      const url = new URL(match[3]);
+      const host = url.hostname;
+      if (url.username || url.password || url.port ||
+          !/^(?:[a-z\d](?:[a-z\d-]{0,61}[a-z\d])?\.)+(?:[a-z]{2,63}|xn--[a-z\d-]+)$/i.test(host) ||
+          /\.(?:local|localhost|internal|home|intranet|lan|test|invalid|example|private|corp|localdomain|onion|arpa)$/i.test(host) ||
+          /\.(?:exe|cmd|bat|msi|dmg|sh|ps1|js|scr|zip|jar|apk)$/i.test(decodeURIComponent(url.pathname)) ||
+          [...url.searchParams.keys()].some(k => /token|auth|password|signature|redirect|credential|session|api[-_]?key/i.test(k))) return null;
+      const title = match[2].split(/[｜|]/)[0].trim() || host;
+      return {title: `[${match[1]}] ${title}`, host, href:url.href};
+    } catch { return null; }
+  }
+
+  function create({current, change, research, openLink, toast}) {
+    const {keys, labels, limit, get, canConfirm} = CompanyProfile;
+    const root = document.getElementById('company-profile');
+    const byId = id => root.querySelector('#profile-' + id);
+    root.classList.add('card');
+    root.setAttribute('role', 'region');
+    root.setAttribute('aria-labelledby', 'profile-heading');
+    root.innerHTML = `
+      <div class="card-heading">
+        ${icon('book')}<h2 id="profile-heading">对方公司资料</h2>
+        <div id="profile-progress">
+          <span id="profile-count" role="status"></span>
+          <span class="profile-track" aria-hidden="true">${'<i></i>'.repeat(keys.length)}</span>
+        </div>
+      </div>
+      <p class="hint" id="profile-subject" hidden></p>
+      <div id="profile-tabs" role="tablist" aria-label="核对资料">
+        ${keys.map((key,i) => `
+          <button type="button" id="profile-tab-${key}" role="tab" aria-controls="profile-panel">
+            <span class="profile-number" aria-hidden="true">0${i+1}</span>
+            <span>${labels[key]}</span><small></small>
+          </button>`).join('')}
+      </div>
+      <div id="profile-panel" role="tabpanel">
+        <div class="field">
+          <div class="profile-tools">
+            <label for="profile-text" id="profile-label"></label>
+            <span id="profile-edited" hidden>已编辑</span>
+            <button id="profile-research" type="button" class="link">${icon('spark')}<span></span></button>
+          </div>
+          <textarea id="profile-text" rows="5" maxlength="${limit}" aria-describedby="profile-note"></textarea>
+        </div>
+        <div id="profile-sources" role="group" aria-label="引用原文" hidden></div>
+        <div class="profile-actions">
+          <p id="profile-note"></p>
+          <button type="button" class="button primary" id="profile-confirm">${icon('check')}<span></span></button>
+        </div>
+      </div>`;
+
+    const tabs = keys.map(key => byId('tab-' + key));
+    const panel = byId('panel'), text = byId('text'), sources = byId('sources');
+    const check = byId('confirm'), search = byId('research');
+    let active = keys[0], project, state = {}, lastSources;
+
+    function showSources(lines) {
+      if (lines === lastSources) return;
+      lastSources = lines;
+      sources.replaceChildren();
+      for (const line of lines.split(/\r?\n/)) {
+        const source = reference(line);
+        if (!source) continue;
+        const link = document.createElement('button');
+        link.type = 'button';
+        link.innerHTML = `${icon('external')}<span></span><small></small>`;
+        link.querySelector('span').textContent = source.title;
+        link.querySelector('small').textContent = source.host;
+        link.title = line;
+        link.addEventListener('click', () => openLink(source.href));
+        sources.append(link);
+      }
+      sources.hidden = !sources.childElementCount;
+    }
+
+    function refresh(selection) {
+      const p = current();
+      const {busy, available, draft, focus} = state;
+      root.hidden = !!draft;
+      const legal = draft ? '' : p.companyProfile?.legalName || p.agentName || '';
+      byId('subject').hidden = !legal || legal === p.company.trim();
+      byId('subject').textContent = legal ? '匹配主体 · ' + legal : '';
+      if (draft) {
+        text.value = '';
+        showSources('');
+        return;
+      }
+      const named = !!p.company?.trim();
+      const rows = keys.map(key => get(p, key));
+      if (p !== project) {
+        project = p;
+        active = keys[rows.findIndex(row => !row.confirmed)] || keys[0];
+      }
+      if (selection) active = selection;
+      const count = rows.filter(row => row.confirmed).length;
+      const progress = `已确认 ${count} / ${keys.length}`;
+      if (byId('count').textContent !== progress) byId('count').textContent = progress;
+      byId('progress').classList.toggle('complete', count === keys.length);
+      root.querySelectorAll('.profile-track i').forEach((el, i) => el.classList.toggle('done', i < count));
+      tabs.forEach((tab,i) => {
+        const key = keys[i], row = rows[i], selected = key === active;
+        const pending = !!row.text.trim();
+        const running = busy && focus === key;
+        tab.dataset.status = running ? 'busy' : row.confirmed ? 'confirmed' : pending ? 'pending' : 'empty';
+        tab.querySelector('small').textContent = running ? '调查中' : row.confirmed ? '已确认'
+          : !pending ? '待调查' : canConfirm(row.text) ? '待确认' : '待补充';
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        if (selected) panel.setAttribute('aria-labelledby',tab.id);
+      });
+
+      const row = rows[keys.indexOf(active)];
+      const ready = canConfirm(row.text);
+      const running = busy && active === focus;
+      byId('label').textContent = labels[active];
+      byId('edited').hidden = !row.edited;
+      search.querySelector('span').textContent = running ? '调查中' : row.text.trim() ? '重新调查' : '调查此项';
+      search.disabled = !named || !available || busy || !!p.sample;
+      search.title = p.sample ? '模拟案例不发起联网调查' : !available ? '请先连接日报codex'
+        : !named ? '请先填写公司名称' : '用日报codex单独调查' + labels[active];
+      text.disabled = !named;
+      text.readOnly = !!busy;
+      text.placeholder = scopes[active];
+      // Avoid replacing the node or writing its value while typing with an IME.
+      if (text.value !== row.text) {
+        text.value = row.text;
+        text.scrollTop = 0;
+      }
+      showSources(row.sources);
+      check.disabled = !named || busy || !ready;
+      check.classList.toggle('primary', !row.confirmed);
+      check.classList.toggle('ghost', row.confirmed);
+      check.querySelector('svg').toggleAttribute('hidden',row.confirmed);
+      check.querySelector('span').textContent = row.confirmed ? '撤销确认' : '确认此项';
+      byId('note').textContent = !named ? '填写公司名称后，可调查或手动补充资料。'
+        : running ? '正在调查此项，原稿已保留。'
+        : busy ? '调查期间可切换查看其他资料。'
+        : row.confirmed ? '修改内容后需重新确认。'
+        : row.text.trim() && !ready ? '本项资料不足，请补充后确认。'
+        : p.sample ? '模拟案例，仅供演示。'
+        : !row.text.trim() && available ? '可单独调查此项，也可直接填写。'
+        : !row.text.trim() ? '可直接填写资料，连接日报codex后可单项调查。'
+        : !p.companyProfile ? '由已有正文提取。首次修改或确认后，后续分析只引用已确认项。'
+        : '核对后逐项确认，已确认内容用于后续分析。';
+    }
+
+    function select(key) {
+      if (keys.includes(key)) refresh(key);
+    }
+
+    tabs.forEach((tab,i) => {
+      tab.addEventListener('click', () => select(keys[i]));
+      tab.addEventListener('keydown', event => {
+        const next = {ArrowRight:i+1, ArrowLeft:i-1, ArrowDown:i+2, ArrowUp:i-2,
+          Home:0, End:keys.length-1}[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        const index = (next + keys.length) % keys.length;
+        select(keys[index]);
+        tabs[index].focus();
+      });
+    });
+
+    search.addEventListener('click', () => {
+      if (!search.disabled && !state.draft) research(active);
+    });
+    text.addEventListener('input', () => {
+      if (text.disabled || text.readOnly || state.draft) return;
+      try { CompanyProfile.edit(current(), active, text.value); }
+      catch (error) { toast(error.message); refresh(); return; }
+      refresh();
+      change();
+    });
+    check.addEventListener('click', event => {
+      if (check.disabled || state.draft || event.detail > 1) return;
+      const p = current(), previous = active;
+      const confirm = !get(p,active).confirmed;
+      try { CompanyProfile.confirm(p, active, confirm); }
+      catch (error) { toast(error.message); return; }
+      if (confirm) {
+        const start = keys.indexOf(active) + 1;
+        const next = [...keys.slice(start), ...keys.slice(0,start)].filter(key => !get(p,key).confirmed);
+        active = next.find(key => canConfirm(get(p,key).text)) || next[0] || active;
+      }
+      refresh();
+      change();
+      if (confirm && active !== previous) byId('tab-' + active).focus({preventScroll:true});
+      toast(labels[previous] + (confirm ? '已确认' : '已撤销确认'));
+    });
+
+    return {
+      render({busy=false, available=true, draft=false, focus=''} = {}) {
+        state = {busy, available, draft, focus};
+        refresh();
+      },
+      select
+    };
+  }
+  return {create};
+})();
+// ── profile-flow.js ──
+'use strict';
+// Keep the original document, each review and the new search result separate.
+// The candidate never enters a saved project before the user accepts it.
+const ProfileFlow=(()=>{
+  const $=id=>document.getElementById(id);
+  function create({current,change,research,openLink,toast,links}){
+    const panel=ProfileUI.create({current,change,research,openLink,toast});
+    const modal=$('profile-preview');
+    $('profile-keep').onclick=()=>modal.close();
+    $('profile-apply').onclick=()=>modal.close('apply');
+    function hasReport(){
+      const p=current();
+      return !!p.background.trim()||CompanyProfile.has(p)&&CompanyProfile.keys.some(k=>p.companyProfile[k].text.trim());
+    }
+    function context(){
+      const p=current();
+      $('profile-context').hidden=!CompanyProfile.has(p);
+      if(!CompanyProfile.has(p))return;
+      const names=CompanyProfile.keys.filter(k=>p.companyProfile[k].confirmed).map(k=>CompanyProfile.labels[k]);
+      $('profile-context-text').textContent=names.length?
+        '本次分析仅引用已确认的公司资料（'+names.join('、')+'）。已生成的文稿不会自动改写。':
+        '公司资料尚未确认。请先核对需要用于分析的项目。';
+    }
+    function prepare(p,result,focus=''){
+      if(focus&&result.focus!==focus)throw Error('本次返回的调查项目不符，原稿已保留。');
+      const trial={...p,subject:p.company.trim()};
+      CompanyProfile.ingest(trial,result,focus);
+      return trial.companyProfile;
+    }
+    function preview(p,profile,key){
+      if(document.querySelector('dialog[open]'))throw Error('请先关闭其他窗口再重试，原稿已保留。');
+      const old=CompanyProfile.get(p,key),next=CompanyProfile.get({...p,companyProfile:profile},key);
+      $('profile-preview-title').textContent='复查'+CompanyProfile.labels[key];
+      $('profile-preview-company').textContent=profile.legalName||profile.subject;
+      $('profile-existing').textContent=old.text||'尚无资料';
+      $('profile-proposed').textContent=next.text;
+      links($('profile-old-links'),old.sources);
+      links($('profile-new-links'),next.sources);
+      modal.returnValue='';
+      modal.showModal();
+      modal.scrollTop=0;
+      return new Promise(resolve=>modal.addEventListener('close',()=>{
+        const accepted=modal.returnValue==='apply';
+        for(const id of ['profile-existing','profile-proposed','profile-preview-company','profile-old-links','profile-new-links'])$(id).replaceChildren();
+        resolve(accepted);
+      },{once:true}));
+    }
+    return {...panel,context,hasReport,prepare,preview};
+  }
+  return {create};
 })();
 // ── app.js ──
 'use strict';
@@ -5692,12 +6357,12 @@ window.BuiltinAgent=(()=>{
   $('agent-help').hidden=!desktopAvailable;
   let desktopState='idle';
   let nextName=null;
-  const stale=()=>nextName!==null||!!current().subject&&current().subject!==company();
-  const captions=['核实主体、主营业务、海外布局和对接线索。','核对三个业务方向，明确资料缺口与项目成立条件。','按出差时间排期，明确每次要见谁、谈什么。','结合背调、弱点分析和当日议题写日报，实录可选。','从调研到实际进展，汇总关键判断与下一步。'];
+  const stale=()=>nextName!==null||!!current().subject&&current().subject!==company()||!!current().companyProfile&&!CompanyProfile.has(current());
+  const captions=['核对公司沿革、实控人与股权结构、主营业务和企业特点。','核对三个业务方向，明确资料缺口与项目成立条件。','按出差时间排期，明确每次要见谁、谈什么。','结合背调、弱点分析和当日议题写日报，实录可选。','从调研到实际进展，汇总关键判断与下一步。'];
   const targets=['background','analysis','plan','daily','summary'];
   let db=Records.create(),step=0,timeout,saveTimer,broken=false;
   const current=()=>db.projects[db.selected];
-  const view=()=>Records.view(current());
+  const view=()=>Records.working(current());
   const company=()=>current().company.trim();
   const text=(id,s)=>{$(id).textContent=s;};
   function toast(message){
@@ -5790,13 +6455,28 @@ window.BuiltinAgent=(()=>{
     const opt=$('projects').options[db.selected];
     if(opt)opt.textContent=(current().sample?'[模拟] ':'')+(company()||'未命名项目');
   }
+  const profile=ProfileFlow.create({current,openLink,toast,links,
+    research:key=>startResearch('desktop',key),
+    change(){
+      current().subject=company();
+      reportButtons();
+      defer();
+    }
+  });
+  function renderProfile(){
+    profile.render({draft:stale(),busy:!!research,available:desktopAvailable&&!current().sample,focus:research?.focus});
+  }
+  function reportButtons(){
+    const disabled=!profile.hasReport()||stale();
+    for(const id of ['read-report','save-report','save-pdf'])$(id).disabled=disabled;
+  }
   function refreshSources(){
     $('missing').hidden=!current().background.trim()||/https?:\/\/\S+/i.test(current().sources);
     links($('source-list'),current().sources);
     const count=$('source-list').childElementCount;
     $('source-panel').hidden=!count;text('source-count','核对原始资料 · '+count+' 条');
     $('mismatch').hidden=!stale();
-    for(const id of ['read-report','save-report','save-pdf'])$(id).disabled=!current().background.trim()||stale();
+    reportButtons();renderProfile();
   }
   function dates(){
     const p=current(),n=(Date.parse(p.end)-Date.parse(p.start))/86400000+1;
@@ -5972,7 +6652,7 @@ window.BuiltinAgent=(()=>{
     text('kicker','STEP 0'+(n+1));
     text('forward-title',n===4?'返回公司背调':'下一步 · '+labels[n+1]);
     if(n===0)refreshSources();
-    if(n===1)$('ability-review').value=p.ability;
+    if(n===1){profile.context();$('ability-review').value=p.ability;}
     if(n===2)planUI();
     if(n===3){
       if(p.start&&p.end&&p.start<=p.end&&(p.day<p.start||p.day>p.end)&&
@@ -6027,7 +6707,7 @@ window.BuiltinAgent=(()=>{
   function applyField(k,v){
     const p=current();
     if(k==='company'&&!p.sample&&company()&&
-      (p.subject||p.background.trim()||p.sources.trim()||p.analysis.trim()||p.plans[5]||p.plans[10]||p.logs.length||p.daily.trim()||p.feedback.trim()||p.summary.trim())){
+      (p.subject||p.companyProfile||p.background.trim()||p.sources.trim()||p.analysis.trim()||p.plans[5]||p.plans[10]||p.logs.length||p.daily.trim()||p.feedback.trim()||p.summary.trim())){
       // New names are held outside the saved project until the user starts a search.
       if(research)abortResearch();
       if(v.trim()!==company()){
@@ -6093,7 +6773,10 @@ window.BuiltinAgent=(()=>{
   $('analyze').onclick=()=>{
     if(!requireName())return;
     if(stale())return toast('请先核对调查主体。');
-    if(!current().background.trim()){navigate(0);$('background').focus();toast('请先检索或补充公司资料，再分析业务线索。');return;}
+    if(!view().background.trim()){
+      navigate(0);
+      if(CompanyProfile.has(current())){$('profile-text').focus();toast('请先确认需要引用的公司资料。');return;}
+      $('background').focus();toast('请先检索或补充公司资料，再分析业务线索。');return;}
     generate('analysis',Business.analyze);
   };
   all('[data-count]').forEach(b=>b.onclick=()=>{
@@ -6208,7 +6891,7 @@ window.BuiltinAgent=(()=>{
   function printSheet(){const sheet=$('print-sheet');sheet.className='paper';fillPaper(sheet,makeOutput()||'暂无正文');}
   $('read-report').onclick=()=>{
     if(!requireName())return;
-    if(!current().background.trim())return toast('请先进行深度背调，或粘贴已有资料。');
+    if(!profile.hasReport())return toast('请先进行深度背调，或粘贴已有资料。');
     if(stale())return toast('当前公司与报告不一致，请重新检索或恢复原公司名称。');
     fillPaper($('paper'),makeOutput(),$('outline'));$('reader').showModal();$('paper').scrollTop=0;
   };
@@ -6218,7 +6901,7 @@ window.BuiltinAgent=(()=>{
   $('read-pdf').onclick=()=>{$('reader').close();output('pdf');};
   $('bundle').onclick=async()=>{
     const p=view();if(!requireName())return;
-    if(!p.background.trim()||!p.analysis.trim()||!p.plan.trim())return toast('请先填写调查资料、需求分析并生成所选出差计划。');
+    if(!profile.hasReport()||!p.analysis.trim()||!p.plan.trim())return toast('请先填写调查资料、需求分析并生成所选出差计划。');
     const issues=Business.audit(p);
     if(!await confirmAction('导出全套出差文件？','将以当前 '+p.count+' 次计划生成四份 Word 和一份 Excel，包含项目里的联系信息。'+(issues.length?'目前有 '+issues.length+' 项待确认，建议作为草稿使用。':''),'导出 ZIP'))return;
     output('zip');
@@ -6255,7 +6938,7 @@ window.BuiltinAgent=(()=>{
     if(type==='pdf'||type==='print'){printSheet();window.print();return;}
     flush();
     try{
-      const p=Records.project(current()),v=Records.view(p);
+      const p=Records.project(current()),v=Records.working(p);
       const base=((p.sample?'模拟资料-':'')+(company()||'未命名公司')).replace(/[\\/:*?"<>|\u0000-\u001f]/g,'_').slice(0,72);
       const dated=step===3&&!['json','xlsx','zip'].includes(type)?p.day+'-':'';
       const mark=s=>p.sample&&!s.startsWith('【模拟')?'【模拟资料】\n'+s:s;
@@ -6264,7 +6947,7 @@ window.BuiltinAgent=(()=>{
         const book=WebDocs.makeXlsx(Business.workbook(v));
         if(type==='xlsx')data=book;
         else{
-          const docs={'公司背调报告':Business.dossier(v),'需求分析':[v.analysis,!v.entry||v.analysis.includes(v.entry)?'':'首选突破口：'+v.entry].filter(Boolean).join('\n\n'),'商务出差计划报告':v.plan,'商务出差总结报告':v.summary||Business.summary(v)};
+          const docs={'公司背调报告':Business.dossier(p),'需求分析':[v.analysis,!v.entry||v.analysis.includes(v.entry)?'':'首选突破口：'+v.entry].filter(Boolean).join('\n\n'),'商务出差计划报告':v.plan,'商务出差总结报告':v.summary||Business.summary(v)};
           const parts={};
           for(const [title,contents] of Object.entries(docs))parts[base+'-'+title+'.docx']=WebDocs.makeDocx(base+' · '+title,mark(contents));
           parts[base+'-商务出差日报.xlsx']=book;
@@ -6304,6 +6987,7 @@ window.BuiltinAgent=(()=>{
     if(step===0)renderMode();
   }
   function renderMode(){
+    renderProfile();
     const sample=current().sample;
     const desktop=research?research.desktop:desktopAvailable;
     const label=desktop?'日报codex 深搜':'网页查证';
@@ -6326,7 +7010,7 @@ window.BuiltinAgent=(()=>{
     if(step===0&&research)return toast('正在自动背调，请等待完成或取消后再试。');
     const service=lookup?window.WebLookup:window.WebChat;
     if(!service)return toast('查询组件尚未加载，请联网刷新页面后重试。');
-    service.open({step:n,project:Records.view(Records.project(p)),toast,apply(body,sources){
+    service.open({step:n,project:n===0?Records.view(Records.project(p)):Records.working(Records.project(p)),toast,apply(body,sources){
       if(p!==current()||n!==step||before!==JSON.stringify(p))return false;
       if(!body?.trim()||body.length>120000||(sources||'').length>120000)throw Error('请核对正文与来源的长度。');
       insert(targets[n],body);
@@ -6350,6 +7034,7 @@ window.BuiltinAgent=(()=>{
   let research=null;
   const updatable=['background','sources','subject','contact','contactSource'];
   function setAutoStatus(state,message,position=0){
+    if(state==='error'&&research?.focus&&message)toast(message);
     $('auto-status').hidden=!message;
     $('auto-status').dataset.state=state;
     text('auto-detail',message||'');
@@ -6391,7 +7076,7 @@ window.BuiltinAgent=(()=>{
   $('auto-undo').onclick=async()=>{
     const p=current(),back=p.researchBackup;
     if(!back||back.company!==company()||research||stale())return;
-    if(!await confirmAction('恢复上版背调？','将恢复上一次自动背调前的正文和来源，保留你手改的联系人及其他步骤。','恢复上版'))return;
+    if(!await confirmAction('恢复上版背调？','将恢复上版调查原文、来源和四项核对状态，覆盖本版的修订。手改的联系人及其他步骤会保留。','恢复上版'))return;
     if(current()!==p||p.researchBackup!==back||back.company!==company())return;
     for(const key of updatable){
       if(key==='contact'&&p.contact!==back.suggestedContact)continue;
@@ -6399,6 +7084,8 @@ window.BuiltinAgent=(()=>{
       p[key]=back[key];
       if($(key))$(key).value=p[key];
     }
+    if(back.companyProfile)p.companyProfile=back.companyProfile;
+    else delete p.companyProfile;
     delete p.researchBackup;
     refreshSources();autoResult();setAutoStatus('','已恢复上版报告和来源。');save();
   };
@@ -6412,7 +7099,8 @@ window.BuiltinAgent=(()=>{
     }
     box.hidden=false;
   }
-  async function startResearch(kind=desktopAvailable?'desktop':'builtin'){
+  async function startResearch(kind=desktopAvailable?'desktop':'builtin',focus=''){
+    if(focus&&(kind!=='desktop'||stale()||!CompanyProfile.keys.includes(focus)))return;
     const desktop=kind==='desktop',smart=kind!=='quick';
     if(desktop&&!desktopAvailable)return;
     if(research||current().sample||step!==0)return;
@@ -6431,10 +7119,10 @@ window.BuiltinAgent=(()=>{
     if(stale())return setAutoStatus('error','现有报告的主体不匹配。请先核对存档或点「＋」新建项目。');
     if(!Investigate.nameOK(company()))return setAutoStatus('error','请填写公司全称。官网请填到下方「官网或所在地」，请勿包含密钥、电话或邮箱。');
     const p=current(),name=company();
-    const watch=['company','market','mode','identity','ability','subject','background','sources'];
+    const watch=['company','market','mode','identity','ability','subject','background','sources','companyProfile'];
     const fingerprint=()=>JSON.stringify(watch.map(k=>p[k]));
     const before=fingerprint(),control=new AbortController();
-    const job={control,smart,desktop,timer:setTimeout(()=>{if(job===research)abortResearch('查询超时，未改动原有资料。请稍后重试。');},desktop?520000:smart?52000:31000)};
+    const job={control,smart,desktop,focus,timer:setTimeout(()=>{if(job===research)abortResearch('查询超时，未改动原有资料。请稍后重试。');},desktop?520000:smart?52000:31000)};
     research=job;
     setBusy(true);
     $('lookup-info').hidden=true;
@@ -6444,10 +7132,10 @@ window.BuiltinAgent=(()=>{
         if(connected)desktopState='ready';
         const stats=Number.isInteger(searches)&&Number.isInteger(opened)?' · '+searches+' 个检索词 · '+opened+' 个网页':'';
         const time=Number.isInteger(elapsed)?' · '+elapsed+' 秒':'';
-        setAutoStatus('busy',stage+stats+time+(detail?'　'+String(detail).slice(0,160):''),1);
+        setAutoStatus('busy',(focus?CompanyProfile.labels[focus]+' · ':'')+stage+stats+time+(detail?'　'+String(detail).slice(0,160):''),1);
         $('auto-progress').removeAttribute('value');
       };
-      const input={name,identity:p.identity,market:p.market,sample:p.sample};
+      const input={name,identity:p.identity,market:p.market,sample:p.sample,...(focus?{focus}:{})};
       const update=(index,msg,total=4)=>{
         if(research!==job)return;
         $('auto-progress').max=total;
@@ -6465,20 +7153,35 @@ window.BuiltinAgent=(()=>{
         showNews(result.leads);
         return setAutoStatus('error',result.onlyLead?'仅查到同名股东线索，未核实登记主体，当前报告已保留。':'本次仅能取得已采集的资料，没有新的可引用联网证据，已保留当前报告。');
       }
+      const next=profile.prepare(p,result,focus);
+      if(focus){
+        clearTimeout(job.timer);
+        const adopt=await profile.preview(p,next,focus);
+        if(job!==research||p!==current()||step!==0)return;
+        if(!adopt)return setAutoStatus('done','已保留当前项和原有确认状态。');
+        if(before!==fingerprint()||stale())return setAutoStatus('error','资料已变更，本次未覆盖。');
+        p.subject=name;p.companyProfile=next;
+        refreshSources();profile.select(focus);
+        const saved=save();
+        setAutoStatus(saved?'done':'error',saved?CompanyProfile.labels[focus]+'已更新，请核对后确认。':'本机保存失败，请导出备份。');
+        return;
+      }
+      const previousProfile=p.companyProfile;
       const previous=Object.fromEntries(updatable.map(k=>[k,p[k]]));
       const fillContact=!p.contact.trim()&&!p.contactSource.trim();
       if(fillContact){p.contact=result.contact;$('contact').value=p.contact;}
       if(fillContact&&!p.contactSource.trim()&&result.contactSource){p.contactSource=result.contactSource;$('contactSource').value=p.contactSource;}
-      if((p.background.trim()||p.sources.trim())&&(result.body!==p.background||result.sources!==p.sources)){
-        p.researchBackup={...previous,company:name,suggestedContact:p.contact,suggestedSource:p.contactSource};
+      if((p.background.trim()||p.sources.trim()||p.companyProfile)&&(result.body!==p.background||result.sources!==p.sources||JSON.stringify(next)!==JSON.stringify(p.companyProfile))){
+        p.researchBackup={...previous,...(p.companyProfile?{companyProfile:p.companyProfile}:{}),company:name,suggestedContact:p.contact,suggestedSource:p.contactSource};
       }
+      if(next)p.companyProfile=next;
       p.subject=name;p.background=result.body;p.sources=result.sources;
       $('background').value=p.background;$('background').scrollTop=0;$('sources').value=p.sources;
       refreshSources();autoResult(result);showNews(result.leads);
       const saved=save();
-      const hint=saved?'已写入当前项目。':'当前浏览器无法自动保存，请导出备份。';
+      const hint=saved?(next?(previousProfile?'手改和已确认项已保留，请核对其余资料。':'请在「对方公司资料」逐项核对。'):'已写入当前项目。'):'当前浏览器无法自动保存，请导出备份。';
       setAutoStatus('done',(desktop?'':smart?'网页查证 · ':'快速查询 · ')+(result.outcome||(result.limited?'已生成有限资料报告。':'背调完成。'))+hint+(p.analysis||p.plans[p.count]?'已有分析和计划未改动。':''));
-      if(innerWidth<780)$('background').closest('article').scrollIntoView({block:'start'});
+      if(innerWidth<780)$(next?'company-profile':'background').scrollIntoView({block:'start'});
     }catch(e){
       if(research===job){
         if(desktop&&e.code==='login')desktopState='login';
