@@ -6,11 +6,18 @@ name: comintro
 on:
   push:
     branches: [main]
+    # site/ か workflow が変わった push だけデプロイ(README だけの変更では動かない)
+    # 只有 site/ 或 workflow 有改动的 push 才部署(只改 README 不触发)
+    paths:
+      - 'site/**'
+      - '.github/workflows/comintro.yml'
 permissions:
   contents: write
 concurrency:
   group: comintro
-  cancel-in-progress: true
+  # 実行中のデプロイを取り消さず、終わるまで次を待たせる(portal 側の「別のデプロイが進行中」を防ぐ)
+  # 不取消正在进行的部署,让下一次排队等它结束(避免 portal 返回「另一个部署正在进行」)
+  cancel-in-progress: false
 env:
   COMINTRO_SITE: weilan
   COMINTRO_PORTAL: https://portal.com-intro.com
